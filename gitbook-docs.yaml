@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS wgGallery Tutorial
+  structure:
+    - type: space
+      key: space-wggallery-tutorial
+      title: XOOPS wgGallery Tutorial
+      path: wggallery-tutorial
+      default: true
+      content:
+        directory: ./
